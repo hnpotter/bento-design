@@ -1,37 +1,37 @@
-# Brick & Bolt Redesign 🏗️
+# Bolt. Construction Intelligence
 
-A modern, neumorphic redesign of a construction tech platform, focusing on user trust, pricing transparency, and visual elegance. This project leverages **Glassmorphism** and **Neumorphism (Soft UI)** design principles to create a tactile, premium user experience for real estate and construction services.
-
-![Project Banner](https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&q=80&w=1200&h=400)
+A modern, "Swiss Precision" redesign of a construction tech platform, focusing on architectural elegance, high trust, and data-driven transparency. This project uses a strict 12-column Bento Grid layout, architectural typography, and a stark, high-contrast aesthetic to convey precision and reliability.
 
 ## ✨ Key Features
 
-### 🎨 Design System
-- **Neumorphism (Soft UI):** Custom Tailwind utilities (`neu-flat`, `neu-pressed`, `neu-concave`) for tactile buttons and cards.
-- **Glassmorphism:** Frosted glass effects for overlays and floating elements.
-- **Organic Shapes:** Non-rectangular, fluid layout elements for a modern aesthetic.
-- **Dark Mode Integration:** High-contrast dark sections mixed with light neumorphic elements for visual depth.
+### 🎨 Design System: "Swiss Precision"
+- **Bento Grid Layout:** Content organized in strict, rectangular blocks (12-column grid).
+- **Architectural Typography:** 
+  - Headlines: `Space Grotesk` (Heavy, tight tracking).
+  - Body: `Inter` (Neutral, high legibility).
+  - Specs: `JetBrains Mono` (Technical data).
+- **High Contrast Palette:** Stark Black (`Zinc-950`) on White/Zinc-50, with Electric Blue (`#2563EB`) accents.
+- **Micro-Interactions:** Subtle hover states, "assembled" entrance animations using Framer Motion.
 
 ### 🛠️ Functional Components
-- **Interactive Cost Estimator:** 
+- **"Living Blueprint" Hero:** Interactive isometric visuals and key metrics.
+- **Smart Cost Estimator:** 
   - Real-time price calculation based on area and location.
-  - Dynamic **Recharts** pie chart visualization.
-  - Package comparison (Basic, Classic, Premium) with visual tier differentiation.
-- **Project Showcase:**
-  - Grid layout with hover effects and status ribbons (Completed, Ongoing).
-  - Detail cards with bed/bath/area specs.
-- **Process Timeline:**
-  - Colorful, gradient-connected step-by-step user journey.
-  - Interactive hover states with "ribbon" animations.
-- **AI Chat Widget:**
-  - Integrated Google Gemini AI for instant customer support.
+  - Interactive dashboard with material toggles and visual feedback.
+  - Dynamic cost breakdown charts.
+- **Live Project Feed:**
+  - Real-time construction site updates (Digital Twin concept).
+  - Visual timeline and status indicators.
+- **Process Workflow:** Step-by-step journey visualization.
+- **AI Chat Widget:** Integrated Google Gemini AI for instant consultation.
 
 ## 🚀 Tech Stack
 
-- **Framework:** [React 18](https://react.dev/)
+- **Framework:** [React 19](https://react.dev/)
 - **Build Tool:** [Vite](https://vitejs.dev/)
 - **Language:** [TypeScript](https://www.typescriptlang.org/)
-- **Styling:** [Tailwind CSS](https://tailwindcss.com/)
+- **Styling:** [Tailwind CSS v4](https://tailwindcss.com/)
+- **Animation:** [Framer Motion](https://www.framer.com/motion/)
 - **Icons:** [Lucide React](https://lucide.dev/)
 - **Charts:** [Recharts](https://recharts.org/)
 - **AI:** Google Gemini API
@@ -40,7 +40,7 @@ A modern, neumorphic redesign of a construction tech platform, focusing on user 
 
 ### Prerequisites
 - Node.js (v18+ recommended)
-- npm or yarn
+- npm
 
 ### Installation
 
@@ -56,7 +56,7 @@ A modern, neumorphic redesign of a construction tech platform, focusing on user 
    ```
 
 3. **Environment Setup**
-   Create a `.env.local` file in the root directory and add your Gemini API key:
+   Create a `.env` file in the root directory (optional, for AI features):
    ```env
    VITE_GEMINI_API_KEY=your_api_key_here
    ```
@@ -75,26 +75,18 @@ A modern, neumorphic redesign of a construction tech platform, focusing on user 
 
 ```
 bolt-redesign/
-├── components/           # Reusable UI components
-│   ├── CostEstimator.tsx # Pricing engine logic & UI
-│   ├── ProcessTimeline.tsx # Steps visualization
-│   ├── ProjectShowcase.tsx # Property grid
-│   └── ChatWidget.tsx    # AI assistant
-├── services/
-│   └── geminiService.ts  # AI API integration
-├── App.tsx               # Main landing page layout
-└── index.html            # Entry point & global styles
+├── public/             # Static assets (favicon, etc.)
+├── src/
+│   ├── components/     # React components (Hero, Estimator, etc.)
+│   ├── lib/            # Utilities (cn, clsx helpers)
+│   ├── services/       # API integrations (Gemini)
+│   ├── App.tsx         # Main layout
+│   └── index.css       # Tailwind directives & global styles
+├── netlify.toml        # Deployment configuration
+├── tailwind.config.js  # Design system tokens
+└── vite.config.ts      # Vite configuration
 ```
-
-## 🎨 Custom CSS Utilities
-
-The project uses custom CSS classes defined in `index.css` (or injected via Tailwind) for the neumorphic look:
-
-- `.neu-flat`: Standard raised element (cards, buttons).
-- `.neu-pressed`: Recessed element (inputs, active states).
-- `.neu-icon-btn`: Circular button with soft shadow.
-- `.neu-glass`: Frosted glass effect.
 
 ---
 
-© 2024 Brick & Bolt Redesign. Crafted with precision.
+© 2024 Bolt Construction Tech. Built with precision.
